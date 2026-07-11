@@ -11,7 +11,7 @@ Static performance analysis for **Crystal**. Detect allocation anti-patterns, al
 ## Categories
 
 <details>
-<summary><b>📊 Array & Enumerable</b> (13 rules)</summary>
+<summary><b>Array & Enumerable</b> (13 rules)</summary>
 
 | ID | Rule | Severity | Fix |
 |---|---|---|---|
@@ -31,7 +31,7 @@ Static performance analysis for **Crystal**. Detect allocation anti-patterns, al
 </details>
 
 <details>
-<summary><b>🔑 Hash</b> (6 rules)</summary>
+<summary><b>Hash</b> (6 rules)</summary>
 
 | ID | Rule | Severity | Fix |
 |---|---|---|---|
@@ -44,7 +44,7 @@ Static performance analysis for **Crystal**. Detect allocation anti-patterns, al
 </details>
 
 <details>
-<summary><b>🔤 String</b> (9 rules)</summary>
+<summary><b>String</b> (9 rules)</summary>
 
 | ID | Rule | Severity | Fix |
 |---|---|---|---|
@@ -60,7 +60,7 @@ Static performance analysis for **Crystal**. Detect allocation anti-patterns, al
 </details>
 
 <details>
-<summary><b>🔄 Resource & IO</b> (8 rules)</summary>
+<summary><b>Resource & IO</b> (8 rules)</summary>
 
 | ID | Rule | Severity | Fix |
 |---|---|---|---|
@@ -75,7 +75,7 @@ Static performance analysis for **Crystal**. Detect allocation anti-patterns, al
 </details>
 
 <details>
-<summary><b>🏷️ Type & Serialization</b> (4 rules)</summary>
+<summary><b>Type & Serialization</b> (4 rules)</summary>
 
 | ID | Rule | Severity | Fix |
 |---|---|---|---|
@@ -86,7 +86,7 @@ Static performance analysis for **Crystal**. Detect allocation anti-patterns, al
 </details>
 
 <details>
-<summary><b>⚙️ Performance & Idiom</b> (9 rules)</summary>
+<summary><b>Performance & Idiom</b> (9 rules)</summary>
 
 | ID | Rule | Severity | Fix |
 |---|---|---|---|
