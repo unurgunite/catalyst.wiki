@@ -68,7 +68,7 @@ Static performance analysis for **Crystal**. Detect allocation anti-patterns, al
 | CAT-013 | [TCPSocket leak](CAT-013) | error | ❌ |
 | CAT-014 | [File.read → streaming](CAT-014) | warning | ✅ |
 | CAT-020 | [IO::Memory → pipe](CAT-020) | info | ✅ |
-| CAT-025 | [File.open leak](CAT-025) | warning | ❌ |
+| CAT-025 | [File.open leak](CAT-025) | info | ❌ |
 | CAT-026 | [Dir.open leak](CAT-026) | warning | ❌ |
 | CAT-027 | [Tempfile leak](CAT-027) | warning | ❌ |
 | CAT-028 | [HTTP::Client leak](CAT-028) | warning | ❌ |
