@@ -50,7 +50,7 @@ Static performance analysis for **Crystal**. Detect allocation anti-patterns, al
 |---|---|---|---|
 | CAT-010 | [String#+ in loop -> String.build](CAT-010) | warning | ❌ |
 | CAT-011 | [Multi-pass gsub](CAT-011) | info | ❌ |
-| CAT-018 | [downcase == -> compare](CAT-018) | info | ✅ |
+| CAT-018 | [match -> matches?](CAT-018) | info | ✅ |
 | CAT-023 | [includes? -> char comparison](CAT-023) | info | ❌ |
 | CAT-032 | [split.first -> split_limit](CAT-032) | info | ❌ |
 | CAT-035 | [split("") -> each_char](CAT-035) | info | ❌ |
@@ -66,8 +66,8 @@ Static performance analysis for **Crystal**. Detect allocation anti-patterns, al
 | ID | Rule | Severity | Fix |
 |---|---|---|---|
 | CAT-013 | [TCPSocket leak](CAT-013) | error | ❌ |
-| CAT-014 | [File.read -> streaming](CAT-014) | warning | ✅ |
-| CAT-020 | [IO::Memory -> pipe](CAT-020) | info | ✅ |
+| CAT-014 | [File.read -> streaming](CAT-014) | warning | ❌ |
+| CAT-020 | [IO::Memory -> pipe](CAT-020) | info | ❌ |
 | CAT-025 | [File.open leak](CAT-025) | info | ❌ |
 | CAT-026 | [Dir.open leak](CAT-026) | warning | ❌ |
 | CAT-027 | [Tempfile leak](CAT-027) | warning | ❌ |
@@ -98,14 +98,14 @@ Static performance analysis for **Crystal**. Detect allocation anti-patterns, al
 
 | ID | Rule | Severity | Fix |
 |---|---|---|---|
-| CAT-017 | [Time.local -> Time.utc](CAT-017) | info | ✅ |
+| CAT-017 | [Time.local -> Time.utc](CAT-017) | info | ❌ |
 | CAT-037 | [Logging block form](CAT-037) | info | ❌ |
-| CAT-038 | [Capacity hints](CAT-038) | info | ❌ |
+| CAT-038 | [Capacity hints](CAT-038) | info (opt-in, off by default) | ❌ |
 | CAT-041 | [Parse -> constant](CAT-041) | info | ❌ |
 | CAT-042 | [sleep(0) -> Fiber.yield](CAT-042) | info | ❌ |
 | CAT-043 | [Random.new reuse](CAT-043) | info | ❌ |
 | CAT-044 | [** -> Math.pow](CAT-044) | info | ❌ |
-| CAT-049 | [Thread.new -> spawn](CAT-049) | warning | ❌ |
+| CAT-049 | [Thread.new -> spawn](CAT-049) | info | ❌ |
 | CAT-050 | [Fiber.new -> spawn](CAT-050) | info | ❌ |
 </details>
 
