@@ -109,6 +109,15 @@ Static performance analysis for **Crystal**. Detect allocation anti-patterns, al
 | CAT-050 | [Fiber.new -> spawn](CAT-050) | info | ❌ |
 </details>
 
+<details>
+<summary><b>Concurrency</b> (2 rules)</summary>
+
+| ID | Rule | Severity | Fix |
+|---|---|---|---|
+| CAT-051 | [Fiber fan-out bound](CAT-051) | warning/info | ❌ |
+| CAT-052 | [Blocking calls in spawn](CAT-052) | warning | ❌ |
+</details>
+
 ---
 
-**Total: 50 rules** | [`catalyst --list-rules`](https://github.com/unurgunite/catalyst?tab=readme-ov-file#usage)
+**Total: 52 rules** | [`catalyst --list-rules`](https://github.com/unurgunite/catalyst?tab=readme-ov-file#usage)
