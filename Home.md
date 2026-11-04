@@ -11,7 +11,7 @@ algorithmic complexity issues, and resource leaks before they reach production.
 
 ## Rules
 
-**44 rules.** Numbers are not contiguous: CAT-019, 024, 036, 040, 044, 046,
+**43 rules.** Numbers are not contiguous: CAT-019, 024, 036, 040, 044, 046,
 047 and 048 were removed, and their numbers stay retired so an old `ignore` entry
 still means what it did.
 
@@ -43,19 +43,18 @@ still means what it did.
 | CAT-006 | [hash.keys.each -> each_key](CAT-006) | warning | yes |
 | CAT-009 | [group_by -> counter hash](CAT-009) | warning | no |
 | CAT-021 | [values.each -> each_value](CAT-021) | warning | no |
-| CAT-030 | [keys.includes? -> has_key?](CAT-030) | info | no |
-| CAT-031 | [values.includes? -> has_value?](CAT-031) | info | no |
+| CAT-030 | [keys.includes? -> has_key?](CAT-030) | info | yes |
+| CAT-031 | [values.includes? -> has_value?](CAT-031) | info | yes |
 </details>
 
 <details>
-<summary><b>String</b> (7 rules)</summary>
+<summary><b>String</b> (6 rules)</summary>
 
 | ID | Rule | Severity | Auto-fix |
 |---|---|---|---|
 | CAT-010 | [String#+ in loop -> String.build](CAT-010) | warning | no |
-| CAT-011 | [Multi-pass gsub](CAT-011) | info | no |
 | CAT-018 | [match -> matches?](CAT-018) | info | yes |
-| CAT-023 | [includes? -> char comparison](CAT-023) | info | no |
+| CAT-023 | [includes? -> char comparison](CAT-023) | info | yes |
 | CAT-032 | [split.first -> split_limit](CAT-032) | info | no |
 | CAT-035 | [split("") -> each_char](CAT-035) | info | no |
 | CAT-039 | [Regex.new in method -> constant](CAT-039) | info | yes |
@@ -120,4 +119,4 @@ still means what it did.
 
 ---
 
-**44 rules** | [`catalyst --list-rules`](https://github.com/unurgunite/catalyst#usage)
+**43 rules** | [`catalyst --list-rules`](https://github.com/unurgunite/catalyst#usage)
