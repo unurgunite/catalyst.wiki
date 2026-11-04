@@ -11,9 +11,7 @@ algorithmic complexity issues, and resource leaks before they reach production.
 
 ## Rules
 
-**43 rules.** Numbers are not contiguous: CAT-019, 024, 036, 040, 044, 046,
-047 and 048 were removed, and their numbers stay retired so an old `ignore` entry
-still means what it did.
+**43 rules.** Numbers are not contiguous: CAT-011, CAT-019, CAT-024, CAT-036, CAT-040, CAT-044, CAT-046, CAT-047, CAT-048 were removed, and their numbers stay retired so an old `ignore` entry still means what it did.
 
 `opt-in` marks a rule that is off by default. Enable one for a single run with
 `--rules <ID>`, or permanently with `rules: {<ID>: {enabled: true}}`.
